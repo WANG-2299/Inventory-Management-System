@@ -1,0 +1,14 @@
+{
+    "bookNotFound": "未找到该书。",
+    "bookDeleteSuccessfully": "图书删除成功",
+    "bookUpdateSuccessfully": "图书更新成功",
+    "bookNameRequired": "书名是必填项。",
+    "bookNameLengthValidation": "书名长度必须在5到100个字符之间。",
+    "priceRequired": "价格是必填项。",
+    "priceRangeValidation": "价格必须在1到1000美元之间。",
+    "stockRequired": "库存数量是必填项。",
+    "stockRangeValidation": "库存数量必须在1到255之间。",
+    "imageRequired": "图片URL是必填项。",
+    "imageUrlInvalid": "图片必须是有效的URL。",
+    "invalidBookId": "无效的图书ID。"
+}

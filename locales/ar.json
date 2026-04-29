@@ -1,0 +1,14 @@
+{
+    "bookNotFound": "الكتاب غير موجود.",
+    "bookDeleteSuccessfully": "تم حذف الكتاب بنجاح",
+    "bookUpdateSuccessfully": "تم تحديث الكتاب بنجاح",
+    "bookNameRequired": "اسم الكتاب مطلوب.",
+    "bookNameLengthValidation": "يجب أن يكون اسم الكتاب بين 5 و100 حرفًا.",
+    "priceRequired": "السعر مطلوب.",
+    "priceRangeValidation": "يجب أن يكون السعر بين 1 و1000 دولار.",
+    "stockRequired": "عدد المخزون مطلوب.",
+    "stockRangeValidation": "يجب أن يكون عدد المخزون بين 1 و255.",
+    "imageRequired": "رابط الصورة مطلوب.",
+    "imageUrlInvalid": "يجب أن يكون رابط الصورة صالحًا.",
+    "invalidBookId": "معرّف الكتاب غير صالح."
+}
